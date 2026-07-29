@@ -1,0 +1,11 @@
+# 编译产物
+cmake-build-debug/
+build/
+*.o
+*.out
+
+# CLion 配置
+.idea/
+
+# macOS 系统文件
+.DS_Store
